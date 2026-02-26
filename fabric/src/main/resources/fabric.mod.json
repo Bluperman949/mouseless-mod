@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "mouseless",
+  "version": "${version}",
+  "name": "Mouseless",
+  "description": "Play Minecraft without a mouse",
+  "authors": [
+    "Bluperman949"
+  ],
+  "contact": {
+    "sources": "https://github.com/Bluperman949/mouseless-mod",
+    "issues": "https://github.com/Bluperman949/mouseless-mod/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/mouseless/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "bluper.mouseless.fabric.client.MouselessModFabricClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "mouseless.client-mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  },
+  "suggests": {
+  }
+}

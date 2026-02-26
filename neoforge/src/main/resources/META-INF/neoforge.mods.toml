@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[10,)"
+issueTrackerURL = "https://github.com/Bluperman949/mouseless-mod/issues"
+license = "MIT"
+
+[[mods]]
+modId = "mouseless"
+version = "${version}"
+displayName = "Mouseless"
+authors = "Bluperman949"
+description = '''
+Play Minecraft without a mouse
+'''
+#logoFile = ""
+
+[[dependencies.mouseless]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.11,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.mouseless]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.11,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[mixins]]
+config = "mouseless.client-mixins.json"
